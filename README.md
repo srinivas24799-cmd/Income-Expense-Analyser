@@ -1,4 +1,4 @@
-# SMS Cashflow Tracker
+# Income & Expense Cashflow Tracker
 
 Turn your bank's SMS alerts into a live income and expense ledger in **your own Google Sheet** — no paid apps, no sharing your data with a finance company, and no coding needed to set it up.
 
